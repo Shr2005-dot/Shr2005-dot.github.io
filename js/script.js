@@ -2,15 +2,16 @@
     'use strict';
 
     const THEME_KEY = 'shaffan-portfolio-theme';
-    const CONTACT_EMAIL = 'mohdshaffan63@gmail.com';
 
     document.addEventListener('DOMContentLoaded', () => {
         initTheme();
+        initScrollProgress();
         initNavbar();
         initMobileDrawer();
+        initConsoleTabs();
         initProjectFilters();
+        initSpotlightCards();
         initCopyButtons();
-        initContactForm();
         initScrollReveal();
         setCurrentYear();
     });
@@ -23,7 +24,7 @@
         const applyTheme = (theme) => {
             html.setAttribute('data-theme', theme);
             if (metaTheme) {
-                metaTheme.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0b0f14');
+                metaTheme.setAttribute('content', theme === 'light' ? '#f8fafc' : '#070a0f');
             }
             if (toggleBtn) {
                 toggleBtn.setAttribute(
@@ -34,8 +35,7 @@
         };
 
         const saved = safeStorageGet(THEME_KEY);
-        const preferred = saved === 'light' || saved === 'dark' ? saved : 'dark';
-        applyTheme(preferred);
+        applyTheme(saved === 'light' || saved === 'dark' ? saved : 'dark');
 
         if (toggleBtn) {
             toggleBtn.addEventListener('click', () => {
@@ -44,6 +44,22 @@
                 safeStorageSet(THEME_KEY, next);
             });
         }
+    }
+
+    function initScrollProgress() {
+        const bar = document.getElementById('scroll-progress');
+        if (!bar) return;
+
+        const update = () => {
+            const doc = document.documentElement;
+            const scrollable = doc.scrollHeight - doc.clientHeight;
+            const pct = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+            bar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+        };
+
+        window.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update, { passive: true });
+        update();
     }
 
     function initNavbar() {
@@ -76,7 +92,7 @@
                         });
                     });
                 },
-                { rootMargin: '-35% 0px -55% 0px', threshold: 0 }
+                { rootMargin: '-32% 0px -56% 0px', threshold: 0 }
             );
             sections.forEach((section) => observer.observe(section));
         }
@@ -118,10 +134,30 @@
         });
     }
 
+    function initConsoleTabs() {
+        const tabs = Array.from(document.querySelectorAll('.console-tab'));
+        const panels = Array.from(document.querySelectorAll('[data-panel]'));
+        if (tabs.length === 0 || panels.length === 0) return;
+
+        tabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+                const target = tab.dataset.tab;
+                tabs.forEach((other) => {
+                    const active = other === tab;
+                    other.classList.toggle('active', active);
+                    other.setAttribute('aria-selected', String(active));
+                });
+                panels.forEach((panel) => {
+                    panel.hidden = panel.dataset.panel !== target;
+                });
+            });
+        });
+    }
+
     function initProjectFilters() {
         const buttons = Array.from(document.querySelectorAll('.filter-btn'));
-        const cards = Array.from(document.querySelectorAll('.project-card'));
-        if (buttons.length === 0 || cards.length === 0) return;
+        const rows = Array.from(document.querySelectorAll('.project-row'));
+        if (buttons.length === 0 || rows.length === 0) return;
 
         buttons.forEach((btn) => {
             btn.addEventListener('click', () => {
@@ -133,14 +169,29 @@
                     other.setAttribute('aria-selected', String(active));
                 });
 
-                cards.forEach((card) => {
-                    const categories = (card.dataset.categories || '').split(/\s+/);
+                rows.forEach((row) => {
+                    const categories = (row.dataset.categories || '').split(/\s+/);
                     const matches = filter === 'all' || categories.includes(filter);
-                    card.classList.toggle('is-hidden', !matches);
+                    row.classList.toggle('is-hidden', !matches);
                     if (matches) {
-                        card.classList.add('is-visible');
+                        row.classList.add('is-visible');
                     }
                 });
+            });
+        });
+    }
+
+    function initSpotlightCards() {
+        if (!window.matchMedia('(pointer: fine)').matches) return;
+        const cards = document.querySelectorAll('.spotlight-card');
+
+        cards.forEach((card) => {
+            card.addEventListener('mousemove', (event) => {
+                const rect = card.getBoundingClientRect();
+                const x = event.clientX - rect.left;
+                const y = event.clientY - rect.top;
+                card.style.setProperty('--mx', `${x}px`);
+                card.style.setProperty('--my', `${y}px`);
             });
         });
     }
@@ -173,34 +224,6 @@
         });
     }
 
-    function initContactForm() {
-        const form = document.getElementById('contact-form');
-        const note = document.getElementById('form-note');
-        if (!form) return;
-
-        form.addEventListener('submit', (event) => {
-            event.preventDefault();
-            const data = new FormData(form);
-            const name = String(data.get('name') || '').trim();
-            const email = String(data.get('email') || '').trim();
-            const subject = String(data.get('subject') || '').trim();
-            const message = String(data.get('message') || '').trim();
-
-            const body = `Hi Shaffan,\n\n${message}\n\n—\n${name}\n${email}`;
-            const mailtoUrl =
-                `mailto:${CONTACT_EMAIL}` +
-                `?subject=${encodeURIComponent(subject)}` +
-                `&body=${encodeURIComponent(body)}`;
-
-            window.location.href = mailtoUrl;
-
-            if (note) {
-                note.textContent = 'Email draft opened in your mail client. Thanks for reaching out!';
-            }
-            showToast('Opening your email client...');
-        });
-    }
-
     function initScrollReveal() {
         const items = document.querySelectorAll('.reveal');
         if (items.length === 0) return;
@@ -218,7 +241,7 @@
                     obs.unobserve(entry.target);
                 });
             },
-            { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+            { threshold: 0.06, rootMargin: '0px 0px -32px 0px' }
         );
 
         items.forEach((el) => observer.observe(el));
@@ -240,7 +263,7 @@
         clearTimeout(toastTimer);
         toastTimer = setTimeout(() => {
             toast.hidden = true;
-        }, 2600);
+        }, 2400);
     }
 
     function safeStorageGet(key) {

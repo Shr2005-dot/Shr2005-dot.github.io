@@ -4,52 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Shaffan Rizwan — Software Engineering Student | Full-Stack & AI/ML</title>
-    <meta name="description" content="Portfolio of Shaffan Rizwan, a BS Software Engineering student in Karachi building full-stack web applications and AI/ML solutions including DeskMind, Finlytics, and Pakistan Traffic Accident Severity Prediction.">
-    <meta name="keywords" content="Shaffan Rizwan, Software Engineering, Full Stack Developer, AI, ML, RAG, FastAPI, React, Next.js, Karachi, Portfolio">
+    <title>Shaffan Rizwan — Software Engineering | Full-Stack, AI/ML &amp; Cybersecurity</title>
+    <meta name="description" content="Portfolio of Shaffan Rizwan, a BS Software Engineering student in Karachi building full-stack web applications, AI/ML systems, and exploring cybersecurity.">
+    <meta name="keywords" content="Shaffan Rizwan, Software Engineering, Full Stack Developer, AI, ML, RAG, Cybersecurity, FastAPI, React, Next.js, Karachi, Portfolio">
     <meta name="author" content="Shaffan Rizwan">
-    <meta property="og:title" content="Shaffan Rizwan — Full-Stack & AI/ML Portfolio">
+    <meta property="og:title" content="Shaffan Rizwan — Full-Stack, AI/ML &amp; Cybersecurity">
     <meta property="og:description" content="BS Software Engineering student building full-stack applications and machine learning pipelines.">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#0c0f14">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c0f14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%232dd4bf' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='%232dd4bf'%3ESR%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#070a0f">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070a0f'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2322d3ee' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='24' fill='%2322d3ee'%3ESR%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <!-- Navbar -->
     <header class="navbar" id="navbar">
-        <div class="container nav-container">
-            <a href="#home" class="nav-logo" aria-label="Shaffan Rizwan Home">
-                <span class="logo-mark">SR</span>
-                <span class="logo-name">Shaffan<span class="accent">.</span></span>
+        <div class="container nav-inner">
+            <a href="#home" class="brand" aria-label="Shaffan Rizwan Home">
+                <span class="brand-bracket">&lt;</span><span class="brand-name">SR</span><span class="brand-bracket">/&gt;</span>
+                <span class="brand-label">Shaffan</span>
             </a>
 
             <nav class="nav-links" aria-label="Primary navigation">
-                <a href="#about" class="nav-link">About</a>
                 <a href="#projects" class="nav-link">Projects</a>
+                <a href="#about" class="nav-link">About</a>
                 <a href="#skills" class="nav-link">Skills</a>
                 <a href="#education" class="nav-link">Education</a>
-                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#certifications" class="nav-link">Certs</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
 
             <div class="nav-actions">
-                <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle theme">
-                    <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <circle cx="12" cy="12" r="4"></circle>
                         <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
                     </svg>
-                    <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
                     </svg>
                 </button>
-                <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost nav-github">
-                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost nav-gh">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
                         <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.73-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
                     </svg>
                     <span>GitHub</span>
@@ -61,617 +64,532 @@
         </div>
     </header>
 
-    <!-- Mobile Navigation Drawer -->
+    <!-- Mobile Drawer -->
     <div class="mobile-backdrop" id="mobile-backdrop" hidden></div>
     <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" hidden>
-        <div class="mobile-drawer-header">
-            <span class="logo-name">Shaffan<span class="accent">.</span></span>
+        <div class="mobile-drawer-head">
+            <span class="brand-mono">&lt;SR/&gt;</span>
             <button class="icon-btn" id="mobile-close-btn" type="button" aria-label="Close navigation menu">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
                     <path d="M18 6 6 18M6 6l12 12"/>
                 </svg>
             </button>
         </div>
         <nav class="mobile-nav">
-            <a href="#about" class="mobile-nav-link">About</a>
-            <a href="#projects" class="mobile-nav-link">Projects</a>
-            <a href="#skills" class="mobile-nav-link">Skills</a>
-            <a href="#education" class="mobile-nav-link">Education</a>
-            <a href="#certifications" class="mobile-nav-link">Certifications</a>
-            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="#projects" class="mobile-nav-link"><span>01</span>Projects</a>
+            <a href="#about" class="mobile-nav-link"><span>02</span>About</a>
+            <a href="#skills" class="mobile-nav-link"><span>03</span>Skills</a>
+            <a href="#education" class="mobile-nav-link"><span>04</span>Education</a>
+            <a href="#certifications" class="mobile-nav-link"><span>05</span>Certifications</a>
+            <a href="#contact" class="mobile-nav-link"><span>06</span>Contact</a>
         </nav>
-        <div class="mobile-drawer-footer">
-            <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">GitHub Profile</a>
+        <div class="mobile-drawer-foot">
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohdshaffan63@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Email on Gmail</a>
+            <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block">GitHub Profile</a>
         </div>
     </aside>
 
     <main id="main-content">
-        <!-- Hero Section -->
+        <!-- Hero -->
         <section class="hero" id="home">
-            <div class="hero-glow" aria-hidden="true"></div>
-            <div class="container hero-grid">
-                <div class="hero-content">
-                    <div class="status-pill">
-                        <span class="status-dot" aria-hidden="true"></span>
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <div class="status-badge">
+                        <span class="pulse-dot" aria-hidden="true"></span>
                         <span>Open to Junior Full-Stack, AI/ML &amp; Cybersecurity Roles</span>
                     </div>
 
-                    <p class="hero-eyebrow">BS Software Engineering · Karachi, Pakistan</p>
-                    <h1 class="hero-title">Shaffan <span class="gradient-text">Rizwan</span></h1>
-                    <p class="hero-subtitle">
-                        Building practical <strong>full-stack applications</strong> and <strong>AI/ML systems</strong> — from RAG-powered SaaS platforms to end-to-end machine learning pipelines.
+                    <p class="hero-kicker">~/karachi-pk · bs-software-engineering</p>
+                    <h1 class="hero-title">Shaffan<br><span class="title-accent">Rizwan</span><span class="cursor-block" aria-hidden="true">_</span></h1>
+                    <p class="hero-desc">
+                        Software Engineering student building clean <strong>full-stack applications</strong> and <strong>AI/ML pipelines</strong>, with an active focus on <strong>cybersecurity</strong>.
                     </p>
 
-                    <div class="hero-actions">
+                    <div class="hero-cta">
                         <a href="#projects" class="btn btn-primary">
-                            <span>Explore Projects</span>
+                            <span>View Projects</span>
                             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M5 12h14M13 5l7 7-7 7"/>
                             </svg>
                         </a>
                         <a href="#contact" class="btn btn-secondary">
-                            <span>Get in Touch</span>
+                            <span>Contact</span>
                         </a>
                     </div>
 
-                    <div class="hero-meta">
-                        <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="meta-link">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-                                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.73-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-                            </svg>
-                            <span>github.com/Shr2005-dot</span>
+                    <div class="hero-links">
+                        <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="inline-link">
+                            github.com/Shr2005-dot ↗
                         </a>
-                        <a href="mailto:mohdshaffan63@gmail.com" class="meta-link">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect x="2" y="4" width="20" height="16" rx="2"/>
-                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                            </svg>
-                            <span>mohdshaffan63@gmail.com</span>
+                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohdshaffan63@gmail.com" target="_blank" rel="noopener noreferrer" class="inline-link">
+                            mohdshaffan63@gmail.com ↗
                         </a>
                     </div>
                 </div>
 
-                <div class="hero-card" aria-label="Developer profile summary">
-                    <div class="terminal-header">
-                        <div class="window-dots" aria-hidden="true">
+                <!-- Creative Interactive Code Console -->
+                <div class="console spotlight-card" aria-label="Interactive developer profile console">
+                    <div class="console-top">
+                        <div class="console-dots" aria-hidden="true">
                             <span></span><span></span><span></span>
                         </div>
-                        <span class="terminal-title">profile.json</span>
+                        <div class="console-tabs" role="tablist" aria-label="Console files">
+                            <button class="console-tab active" type="button" data-tab="profile" role="tab" aria-selected="true">profile.json</button>
+                            <button class="console-tab" type="button" data-tab="stack" role="tab" aria-selected="false">stack.sh</button>
+                            <button class="console-tab" type="button" data-tab="contact" role="tab" aria-selected="false">contact.txt</button>
+                        </div>
                     </div>
-                    <pre class="terminal-body"><code><span class="tok-punc">{</span>
-  <span class="tok-key">"name"</span>: <span class="tok-str">"Shaffan Rizwan"</span>,
-  <span class="tok-key">"degree"</span>: <span class="tok-str">"BS Software Engineering"</span>,
-  <span class="tok-key">"university"</span>: <span class="tok-str">"UIT University, Karachi"</span>,
-  <span class="tok-key">"focus"</span>: <span class="tok-punc">[</span>
-    <span class="tok-str">"Full-Stack Development"</span>,
-    <span class="tok-str">"AI / ML &amp; RAG Systems"</span>,
-    <span class="tok-str">"Cybersecurity"</span>
-  <span class="tok-punc">]</span>,
-  <span class="tok-key">"core_stack"</span>: <span class="tok-punc">[</span>
-    <span class="tok-str">"React"</span>, <span class="tok-str">"FastAPI"</span>, <span class="tok-str">"Python"</span>,
-    <span class="tok-str">"PostgreSQL"</span>, <span class="tok-str">"Spring Boot"</span>
-  <span class="tok-punc">]</span>,
-  <span class="tok-key">"featured_live"</span>: <span class="tok-str">"deskmind-theta.vercel.app"</span>
-<span class="tok-punc">}</span></code></pre>
-                    <div class="terminal-footer">
-                        <span class="live-chip">
-                            <span class="status-dot" aria-hidden="true"></span>
-                            DeskMind is live
-                        </span>
-                        <a href="https://deskmind-theta.vercel.app/" target="_blank" rel="noopener noreferrer" class="terminal-link">Open Demo →</a>
+
+                    <div class="console-panels">
+                        <pre class="console-code" data-panel="profile" role="tabpanel"><code><span class="t-p">{</span>
+  <span class="t-k">"name"</span>: <span class="t-s">"Shaffan Rizwan"</span>,
+  <span class="t-k">"degree"</span>: <span class="t-s">"BS Software Engineering"</span>,
+  <span class="t-k">"university"</span>: <span class="t-s">"UIT University, Karachi"</span>,
+  <span class="t-k">"focus"</span>: <span class="t-p">[</span>
+    <span class="t-s">"Full-Stack Development"</span>,
+    <span class="t-s">"AI / ML &amp; RAG Systems"</span>,
+    <span class="t-s">"Cybersecurity"</span>
+  <span class="t-p">]</span>,
+  <span class="t-k">"live_project"</span>: <span class="t-s">"deskmind-theta.vercel.app"</span>
+<span class="t-p">}</span></code></pre>
+
+                        <pre class="console-code" data-panel="stack" role="tabpanel" hidden><code><span class="t-c"># Core languages &amp; frameworks</span>
+<span class="t-k">$</span> echo $DEV
+<span class="t-s">React · Node.js · FastAPI · Spring Boot · Django</span>
+
+<span class="t-k">$</span> echo $LANGUAGES
+<span class="t-s">Python · Java · JavaScript · HTML · CSS</span>
+
+<span class="t-k">$</span> echo $DATA_ML
+<span class="t-s">ML · EDA · Feature Engineering · LLM · RAG</span>
+
+<span class="t-k">$</span> echo $DATABASES
+<span class="t-s">PostgreSQL · MySQL · SQL</span></code></pre>
+
+                        <pre class="console-code" data-panel="contact" role="tabpanel" hidden><code><span class="t-c">// Direct contact channels</span>
+EMAIL    : <span class="t-s">mohdshaffan63@gmail.com</span>
+PHONE    : <span class="t-s">0322-9182734</span>
+GITHUB   : <span class="t-s">github.com/Shr2005-dot</span>
+LOCATION : <span class="t-s">Karachi, Pakistan</span>
+STATUS   : <span class="t-k">Available for internships &amp; junior roles</span></code></pre>
+                    </div>
+
+                    <div class="console-foot">
+                        <span class="console-status"><span class="pulse-dot" aria-hidden="true"></span>DeskMind live</span>
+                        <a href="https://deskmind-theta.vercel.app/" target="_blank" rel="noopener noreferrer" class="console-link">deskmind-theta.vercel.app ↗</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section class="section section-alt" id="about">
-            <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-eyebrow">01 / About</span>
-                    <h2 class="section-title">Engineering software with clarity &amp; intelligence</h2>
-                </div>
-
-                <div class="about-grid">
-                    <div class="about-bio reveal">
-                        <p class="lead">
-                            Software Engineering student with hands-on experience building full-stack applications and machine learning models.
-                        </p>
-                        <p>
-                            My interests go beyond full-stack development into AI and ML as well, with practical exposure through exploratory data analysis (EDA), feature engineering, and model building.
-                        </p>
-                        <p>
-                            Proficient in Python, Java, JavaScript, HTML, CSS, Node.js, React, FastAPI, and Spring Boot, with database experience in MySQL, SQL, and PostgreSQL. I am looking to apply these skills in a junior full-stack development or AI/ML-focused role.
-                        </p>
-                    </div>
-
-                    <div class="about-facts reveal">
-                        <div class="fact-card">
-                            <span class="fact-label">Strengths</span>
-                            <div class="chip-row">
-                                <span class="chip">Fast learner</span>
-                                <span class="chip">Self-motivated</span>
-                                <span class="chip">Adaptable</span>
-                                <span class="chip">Strong problem-solver</span>
-                            </div>
-                        </div>
-
-                        <div class="fact-row">
-                            <div class="fact-card">
-                                <span class="fact-label">Languages</span>
-                                <p class="fact-value">English, Urdu</p>
-                            </div>
-                            <div class="fact-card">
-                                <span class="fact-label">Location</span>
-                                <p class="fact-value">Karachi, Pakistan</p>
-                            </div>
-                        </div>
-
-                        <div class="fact-card">
-                            <span class="fact-label">Interests</span>
-                            <div class="chip-row">
-                                <span class="chip">Coding</span>
-                                <span class="chip">Cybersecurity</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
+        <!-- Projects (Clean, Organized Numbered Showcase) -->
         <section class="section" id="projects">
             <div class="container">
-                <div class="section-header section-header-row reveal">
+                <div class="section-head section-head-split reveal">
                     <div>
-                        <span class="section-eyebrow">02 / Projects</span>
-                        <h2 class="section-title">Featured Work</h2>
-                        <p class="section-subtitle">Selected full-stack and machine learning projects from my CV.</p>
+                        <span class="eyebrow">01 // Projects</span>
+                        <h2 class="section-title">Selected Builds</h2>
+                        <p class="section-lead">Organized overview of my full-stack, SaaS, and machine learning work.</p>
                     </div>
 
-                    <div class="filter-tabs" role="tablist" aria-label="Filter projects">
-                        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All (3)</button>
-                        <button class="filter-btn" type="button" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
-                        <button class="filter-btn" type="button" data-filter="ai" role="tab" aria-selected="false">AI &amp; ML</button>
+                    <div class="filter-bar" role="tablist" aria-label="Filter projects">
+                        <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All <span class="count">3</span></button>
+                        <button class="filter-btn" type="button" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack <span class="count">2</span></button>
+                        <button class="filter-btn" type="button" data-filter="ai" role="tab" aria-selected="false">AI &amp; ML <span class="count">3</span></button>
                     </div>
                 </div>
 
-                <div class="projects-grid">
-                    <!-- Featured Project: DeskMind -->
-                    <article class="project-card project-featured reveal" data-categories="fullstack ai">
-                        <div class="project-visual visual-deskmind" aria-hidden="true">
-                            <div class="mockup-window">
-                                <div class="mockup-bar">
-                                    <div class="window-dots"><span></span><span></span><span></span></div>
-                                    <span class="mockup-url">deskmind-theta.vercel.app</span>
-                                </div>
-                                <div class="mockup-chat">
-                                    <div class="chat-msg chat-user">How do I reset my API key?</div>
-                                    <div class="chat-msg chat-bot">
-                                        <span class="bot-badge">RAG · Grounded</span>
-                                        <p>Go to <strong>Settings → API Keys</strong> and select <em>Regenerate</em>. Active widgets update automatically.</p>
-                                        <div class="citation-row">
-                                            <span>[1] docs/auth.md</span>
-                                            <span>[2] widget-guide.pdf</span>
-                                        </div>
-                                    </div>
-                                    <div class="mockup-metrics">
-                                        <div><strong>pgvector</strong><span>Retrieval</span></div>
-                                        <div><strong>Sources</strong><span>Citations</span></div>
-                                        <div><strong>Widget</strong><span>Embeddable</span></div>
-                                    </div>
-                                </div>
-                            </div>
+                <div class="project-list">
+                    <!-- 01: DeskMind -->
+                    <article class="project-row spotlight-card reveal" data-categories="fullstack ai">
+                        <div class="project-index">
+                            <span class="index-num">01</span>
+                            <span class="index-cat">Full-Stack · AI SaaS</span>
                         </div>
 
-                        <div class="project-body">
-                            <div class="project-top">
-                                <span class="project-type">Featured · Full-Stack &amp; AI SaaS</span>
-                                <span class="status-tag status-live">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    Live Demo
-                                </span>
+                        <div class="project-main">
+                            <div class="project-meta-line">
+                                <span class="badge badge-live"><span class="pulse-dot" aria-hidden="true"></span>Live Demo</span>
+                                <span class="project-domain">Customer Support Platform</span>
                             </div>
 
-                            <h3 class="project-title">DeskMind — AI Customer Support SaaS</h3>
-                            <p class="project-desc">
+                            <h3 class="project-name">DeskMind — AI Customer Support SaaS</h3>
+                            <p class="project-summary">
                                 Built a RAG-based AI chatbot platform with FastAPI, Next.js, PostgreSQL/pgvector, and LLM APIs, featuring document ingestion, grounded responses, source citations, analytics, lead capture, and an embeddable chatbot widget.
                             </p>
 
-                            <ul class="project-highlights">
-                                <li>Document ingestion &amp; semantic retrieval with PostgreSQL/pgvector</li>
-                                <li>Grounded LLM responses with verifiable source citations</li>
-                                <li>Built-in analytics, lead capture, and embeddable chat widget</li>
+                            <ul class="project-points">
+                                <li>Document ingestion &amp; semantic retrieval via PostgreSQL/pgvector</li>
+                                <li>Grounded LLM answers with citations, analytics &amp; lead capture</li>
+                                <li>Embeddable chatbot widget ready for external sites</li>
                             </ul>
 
-                            <div class="tag-list">
-                                <span class="tag">FastAPI</span>
-                                <span class="tag">Next.js</span>
-                                <span class="tag">PostgreSQL</span>
-                                <span class="tag">pgvector</span>
-                                <span class="tag">RAG</span>
-                                <span class="tag">LLM APIs</span>
-                            </div>
+                            <div class="project-bottom">
+                                <div class="tags">
+                                    <span>FastAPI</span>
+                                    <span>Next.js</span>
+                                    <span>PostgreSQL</span>
+                                    <span>pgvector</span>
+                                    <span>RAG</span>
+                                    <span>LLM APIs</span>
+                                </div>
 
-                            <div class="project-actions">
-                                <a href="https://deskmind-theta.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <a href="https://deskmind-theta.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                                     <span>Live Demo</span>
-                                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                         <path d="M15 3h6v6M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/>
                                     </svg>
                                 </a>
                             </div>
                         </div>
-                    </article>
 
-                    <!-- Project 2: Pakistan Traffic Accident Severity Prediction -->
-                    <article class="project-card reveal" data-categories="ai">
-                        <div class="project-visual visual-traffic" aria-hidden="true">
-                            <div class="pipeline-viz">
-                                <div class="pipeline-label">ML Pipeline Architecture</div>
-                                <div class="pipeline-steps">
-                                    <div class="pipe-node"><span>01</span>EDA &amp; Cleaning</div>
-                                    <div class="pipe-arrow">↓</div>
-                                    <div class="pipe-node"><span>02</span>SMOTE Balancing</div>
-                                    <div class="pipe-arrow">↓</div>
-                                    <div class="pipe-node"><span>03</span>Ensemble Feature Selection</div>
-                                    <div class="pipe-arrow">↓</div>
-                                    <div class="pipe-row">
-                                        <div class="pipe-node pipe-accent">XGBoost</div>
-                                        <div class="pipe-node pipe-accent">Random Forest</div>
-                                    </div>
-                                    <div class="pipe-arrow">↓</div>
-                                    <div class="pipe-node pipe-out">Streamlit Prediction App</div>
-                                </div>
+                        <div class="project-diagram" aria-hidden="true">
+                            <div class="diag-title">RAG Architecture</div>
+                            <div class="diag-flow">
+                                <div class="diag-node">Docs Ingestion</div>
+                                <div class="diag-sep">↓</div>
+                                <div class="diag-node diag-accent">pgvector Retrieval</div>
+                                <div class="diag-sep">↓</div>
+                                <div class="diag-node">LLM + Citations</div>
+                                <div class="diag-sep">↓</div>
+                                <div class="diag-node diag-dashed">Embeddable Widget</div>
                             </div>
                         </div>
+                    </article>
 
-                        <div class="project-body">
-                            <div class="project-top">
-                                <span class="project-type">Machine Learning · Team Project</span>
-                                <span class="status-tag status-offline">Streamlit App</span>
+                    <!-- 02: Pakistan Traffic Accident Severity Prediction -->
+                    <article class="project-row spotlight-card reveal" data-categories="ai">
+                        <div class="project-index">
+                            <span class="index-num">02</span>
+                            <span class="index-cat">AI &amp; ML · Team</span>
+                        </div>
+
+                        <div class="project-main">
+                            <div class="project-meta-line">
+                                <span class="badge badge-neutral">Streamlit App</span>
+                                <span class="project-domain">Predictive Pipeline</span>
                             </div>
 
-                            <h3 class="project-title">Pakistan Traffic Accident Severity Prediction</h3>
-                            <p class="project-desc">
+                            <h3 class="project-name">Pakistan Traffic Accident Severity Prediction</h3>
+                            <p class="project-summary">
                                 Built a team ML pipeline (EDA, SMOTE balancing, ensemble feature selection) to predict accident severity.
                             </p>
 
-                            <ul class="project-highlights">
-                                <li>Exploratory data analysis, SMOTE class balancing &amp; ensemble feature selection</li>
+                            <ul class="project-points">
+                                <li>EDA, SMOTE class balancing &amp; ensemble feature selection workflow</li>
                                 <li>Trained XGBoost and Random Forest models with a Streamlit app to present predictions</li>
                             </ul>
 
-                            <div class="tag-list">
-                                <span class="tag">Python</span>
-                                <span class="tag">EDA</span>
-                                <span class="tag">SMOTE</span>
-                                <span class="tag">XGBoost</span>
-                                <span class="tag">Random Forest</span>
-                                <span class="tag">Streamlit</span>
+                            <div class="project-bottom">
+                                <div class="tags">
+                                    <span>Python</span>
+                                    <span>EDA</span>
+                                    <span>SMOTE</span>
+                                    <span>XGBoost</span>
+                                    <span>Random Forest</span>
+                                    <span>Streamlit</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-diagram" aria-hidden="true">
+                            <div class="diag-title">ML Pipeline</div>
+                            <div class="diag-flow">
+                                <div class="diag-node">EDA &amp; Cleaning</div>
+                                <div class="diag-sep">↓</div>
+                                <div class="diag-node">SMOTE Balancing</div>
+                                <div class="diag-sep">↓</div>
+                                <div class="diag-split">
+                                    <div class="diag-node diag-accent">XGBoost</div>
+                                    <div class="diag-node diag-accent">RF</div>
+                                </div>
+                                <div class="diag-sep">↓</div>
+                                <div class="diag-node diag-dashed">Streamlit UI</div>
                             </div>
                         </div>
                     </article>
 
-                    <!-- Project 3: Finlytics -->
-                    <article class="project-card reveal" data-categories="fullstack ai">
-                        <div class="project-visual visual-finlytics" aria-hidden="true">
-                            <div class="finance-viz">
-                                <div class="finance-header">
-                                    <span class="finance-title">Spending Overview</span>
-                                    <span class="oauth-pill">Google OAuth</span>
-                                </div>
-                                <div class="bar-list">
-                                    <div class="bar-row">
-                                        <span>Food &amp; Dining</span>
-                                        <div class="bar-track"><div class="bar-fill" style="width: 72%"></div></div>
-                                    </div>
-                                    <div class="bar-row">
-                                        <span>Transport</span>
-                                        <div class="bar-track"><div class="bar-fill" style="width: 48%"></div></div>
-                                    </div>
-                                    <div class="bar-row">
-                                        <span>Utilities</span>
-                                        <div class="bar-track"><div class="bar-fill" style="width: 60%"></div></div>
-                                    </div>
-                                    <div class="bar-row">
-                                        <span>Subscriptions</span>
-                                        <div class="bar-track"><div class="bar-fill" style="width: 34%"></div></div>
-                                    </div>
-                                </div>
-                                <div class="finance-footer">
-                                    <span>Auto-Categorization</span>
-                                    <span>Visual Analytics</span>
+                    <!-- 03: Finlytics -->
+                    <article class="project-row spotlight-card reveal" data-categories="fullstack ai">
+                        <div class="project-index">
+                            <span class="index-num">03</span>
+                            <span class="index-cat">Full-Stack · AI</span>
+                        </div>
+
+                        <div class="project-main">
+                            <div class="project-meta-line">
+                                <span class="badge badge-neutral">Finance Tracker</span>
+                                <span class="project-domain">Personal Analytics</span>
+                            </div>
+
+                            <h3 class="project-name">Finlytics (AI-Powered Personal Finance Tracker)</h3>
+                            <p class="project-summary">
+                                Built a full-stack finance tracker (React, FastAPI, Python, PostgreSQL) with Google OAuth login, automated expense categorization, and visual spending analytics.
+                            </p>
+
+                            <ul class="project-points">
+                                <li>Google OAuth login backed by FastAPI and PostgreSQL</li>
+                                <li>Automated expense categorization with visual spending analytics</li>
+                            </ul>
+
+                            <div class="project-bottom">
+                                <div class="tags">
+                                    <span>React</span>
+                                    <span>FastAPI</span>
+                                    <span>Python</span>
+                                    <span>PostgreSQL</span>
+                                    <span>Google OAuth</span>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="project-body">
-                            <div class="project-top">
-                                <span class="project-type">Full-Stack &amp; AI</span>
-                                <span class="status-tag status-offline">Finance Tracker</span>
+                        <div class="project-diagram" aria-hidden="true">
+                            <div class="diag-title">Spending Signals</div>
+                            <div class="diag-bars">
+                                <div class="mini-bar"><span>Food</span><div><i style="width:74%"></i></div></div>
+                                <div class="mini-bar"><span>Transit</span><div><i style="width:46%"></i></div></div>
+                                <div class="mini-bar"><span>Bills</span><div><i style="width:62%"></i></div></div>
+                                <div class="mini-bar"><span>Other</span><div><i style="width:32%"></i></div></div>
                             </div>
-
-                            <h3 class="project-title">Finlytics (AI-Powered Personal Finance Tracker)</h3>
-                            <p class="project-desc">
-                                Built a full-stack finance tracker (React, FastAPI, Python, PostgreSQL) with Google OAuth login, automated expense categorization, and visual spending analytics.
-                            </p>
-
-                            <ul class="project-highlights">
-                                <li>Secure Google OAuth authentication backed by FastAPI &amp; PostgreSQL</li>
-                                <li>Automated expense categorization and interactive spending analytics</li>
-                            </ul>
-
-                            <div class="tag-list">
-                                <span class="tag">React</span>
-                                <span class="tag">FastAPI</span>
-                                <span class="tag">Python</span>
-                                <span class="tag">PostgreSQL</span>
-                                <span class="tag">Google OAuth</span>
-                            </div>
+                            <div class="diag-caption">OAuth · Auto-categorized</div>
                         </div>
                     </article>
                 </div>
 
-                <div class="projects-footer reveal">
-                    <p>Explore more code and ongoing repositories on GitHub.</p>
-                    <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
-                            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.73-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-                        </svg>
-                        <span>Visit github.com/Shr2005-dot</span>
+                <div class="section-foot reveal">
+                    <span>More repositories &amp; experiments live on GitHub.</span>
+                    <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="inline-link strong">
+                        github.com/Shr2005-dot →
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- Skills Section -->
-        <section class="section section-alt" id="skills">
+        <!-- About -->
+        <section class="section section-border" id="about">
             <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-eyebrow">03 / Technical Skills</span>
-                    <h2 class="section-title">Stack &amp; Core Competencies</h2>
+                <div class="section-head reveal">
+                    <span class="eyebrow">02 // About</span>
+                    <h2 class="section-title">Simple systems. Practical engineering.</h2>
                 </div>
 
-                <div class="skills-grid">
-                    <div class="skill-card reveal">
-                        <div class="skill-card-head">
-                            <span class="skill-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <polyline points="16 18 22 12 16 6"></polyline>
-                                    <polyline points="8 6 2 12 8 18"></polyline>
-                                </svg>
-                            </span>
-                            <h3>Development</h3>
-                        </div>
-                        <div class="chip-row">
-                            <span class="chip chip-lg">React</span>
-                            <span class="chip chip-lg">Node.js</span>
-                            <span class="chip chip-lg">Java</span>
-                            <span class="chip chip-lg">Spring Boot</span>
-                            <span class="chip chip-lg">Django</span>
-                            <span class="chip chip-lg">FastAPI</span>
-                            <span class="chip chip-lg">Python</span>
-                            <span class="chip chip-lg">JavaScript</span>
-                            <span class="chip chip-lg">HTML</span>
-                            <span class="chip chip-lg">CSS</span>
-                        </div>
+                <div class="about-layout">
+                    <div class="about-prose reveal">
+                        <p class="lead">
+                            Software Engineering student with hands-on experience building full-stack applications and machine learning models.
+                        </p>
+                        <p>
+                            My interests go beyond full-stack development into AI, ML, and cybersecurity — with practical exposure through exploratory data analysis (EDA), feature engineering, and model building.
+                        </p>
+                        <p>
+                            Proficient in Python, Java, JavaScript, HTML, CSS, Node.js, React, FastAPI, and Spring Boot, with database experience in MySQL, SQL, and PostgreSQL. Looking to apply these skills in a junior full-stack development, AI/ML, or cybersecurity-focused role.
+                        </p>
                     </div>
 
-                    <div class="skill-card reveal">
-                        <div class="skill-card-head">
-                            <span class="skill-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-                                    <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
-                                </svg>
-                            </span>
-                            <h3>Databases</h3>
+                    <div class="about-specs reveal">
+                        <div class="spec-row">
+                            <span class="spec-k">Location</span>
+                            <span class="spec-v">Karachi, Pakistan</span>
                         </div>
-                        <div class="chip-row">
-                            <span class="chip chip-lg">MySQL</span>
-                            <span class="chip chip-lg">SQL</span>
-                            <span class="chip chip-lg">PostgreSQL</span>
+                        <div class="spec-row">
+                            <span class="spec-k">Languages</span>
+                            <span class="spec-v">English, Urdu</span>
                         </div>
-                    </div>
-
-                    <div class="skill-card reveal">
-                        <div class="skill-card-head">
-                            <span class="skill-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4Z"></path>
-                                    <path d="M6 10v2a6 6 0 0 0 12 0v-2"></path>
-                                    <path d="M12 18v4M8 22h8"></path>
-                                </svg>
-                            </span>
-                            <h3>Data &amp; ML</h3>
+                        <div class="spec-row">
+                            <span class="spec-k">Interests</span>
+                            <span class="spec-v">Coding · Cybersecurity</span>
                         </div>
-                        <div class="chip-row">
-                            <span class="chip chip-lg">Machine Learning</span>
-                            <span class="chip chip-lg">Exploratory Data Analysis (EDA)</span>
-                            <span class="chip chip-lg">Feature Engineering</span>
-                            <span class="chip chip-lg">LLM</span>
-                            <span class="chip chip-lg">RAG</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-card reveal">
-                        <div class="skill-card-head">
-                            <span class="skill-icon" aria-hidden="true">
-                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"></path>
-                                </svg>
-                            </span>
-                            <h3>Tools &amp; Concepts</h3>
-                        </div>
-                        <div class="chip-row">
-                            <span class="chip chip-lg">API Development</span>
-                            <span class="chip chip-lg">Full Stack Development</span>
-                            <span class="chip chip-lg">Operating Systems</span>
-                            <span class="chip chip-lg">Computer Networks</span>
-                            <span class="chip chip-lg">Git / GitHub</span>
+                        <div class="spec-row">
+                            <span class="spec-k">Strengths</span>
+                            <span class="spec-v">Fast learner, self-motivated, adaptable, strong problem-solver</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Education Section -->
-        <section class="section" id="education">
+        <!-- Skills -->
+        <section class="section section-border" id="skills">
             <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-eyebrow">04 / Education</span>
-                    <h2 class="section-title">Academic Background</h2>
+                <div class="section-head reveal">
+                    <span class="eyebrow">03 // Skills</span>
+                    <h2 class="section-title">Technical Matrix</h2>
                 </div>
 
-                <div class="timeline">
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot" aria-hidden="true"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-head">
-                                <span class="timeline-date">September 2024 – Present</span>
-                            </div>
+                <div class="skills-list">
+                    <div class="skill-row reveal">
+                        <h3 class="skill-cat">Development</h3>
+                        <div class="skill-chips">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>Django</span>
+                            <span>FastAPI</span>
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row reveal">
+                        <h3 class="skill-cat">Databases</h3>
+                        <div class="skill-chips">
+                            <span>MySQL</span>
+                            <span>SQL</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row reveal">
+                        <h3 class="skill-cat">Data &amp; ML</h3>
+                        <div class="skill-chips">
+                            <span>Machine Learning</span>
+                            <span>Exploratory Data Analysis (EDA)</span>
+                            <span>Feature Engineering</span>
+                            <span>LLM</span>
+                            <span>RAG</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row reveal">
+                        <h3 class="skill-cat">Tools &amp; Concepts</h3>
+                        <div class="skill-chips">
+                            <span>API Development</span>
+                            <span>Full Stack Development</span>
+                            <span>Operating Systems</span>
+                            <span>Computer Networks</span>
+                            <span>Git / GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section section-border" id="education">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">04 // Education</span>
+                    <h2 class="section-title">Academic Timeline</h2>
+                </div>
+
+                <div class="edu-list">
+                    <article class="edu-item reveal">
+                        <span class="edu-date">Sep 2024 – Present</span>
+                        <div>
                             <h3>Software Engineering (Bachelors)</h3>
-                            <p class="timeline-place">UIT University · Karachi</p>
+                            <p>UIT University · Karachi</p>
                         </div>
                     </article>
 
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot" aria-hidden="true"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-head">
-                                <span class="timeline-date">August 2021 – June 2023</span>
-                            </div>
+                    <article class="edu-item reveal">
+                        <span class="edu-date">Aug 2021 – Jun 2023</span>
+                        <div>
                             <h3>Pre-Engineering (Intermediate)</h3>
-                            <p class="timeline-place">Aga Khan Higher Secondary School · Karachi</p>
+                            <p>Aga Khan Higher Secondary School · Karachi</p>
                         </div>
                     </article>
 
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot" aria-hidden="true"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-head">
-                                <span class="timeline-date">August 2019 – July 2021</span>
-                            </div>
+                    <article class="edu-item reveal">
+                        <span class="edu-date">Aug 2019 – Jul 2021</span>
+                        <div>
                             <h3>Computer Science (Matriculation)</h3>
-                            <p class="timeline-place">Habib Public School · Karachi</p>
+                            <p>Habib Public School · Karachi</p>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- Certifications Section -->
-        <section class="section section-alt" id="certifications">
+        <!-- Certifications -->
+        <section class="section section-border" id="certifications">
             <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-eyebrow">05 / Certifications &amp; Courses</span>
-                    <h2 class="section-title">Continuous Learning &amp; Recognition</h2>
+                <div class="section-head reveal">
+                    <span class="eyebrow">05 // Certifications</span>
+                    <h2 class="section-title">Courses &amp; Recognition</h2>
                 </div>
 
                 <div class="certs-grid">
-                    <article class="cert-card reveal">
-                        <span class="cert-badge">AI / NLP</span>
+                    <article class="cert-item spotlight-card reveal">
+                        <span class="cert-tag">AI / NLP</span>
                         <h3>Hugging Face LLM Course</h3>
-                        <p class="cert-issuer">Hugging Face</p>
-                        <p class="cert-desc">Completed coursework covering transformers, tokenization, and fine-tuning NLP models.</p>
+                        <p class="cert-org">Hugging Face</p>
+                        <p class="cert-note">Completed coursework covering transformers, tokenization, and fine-tuning NLP models.</p>
                     </article>
 
-                    <article class="cert-card reveal">
-                        <span class="cert-badge">Networking</span>
+                    <article class="cert-item spotlight-card reveal">
+                        <span class="cert-tag">Networking</span>
                         <h3>HCIA Datacom V2.0</h3>
-                        <p class="cert-issuer">Huawei ICT Academy</p>
-                        <p class="cert-desc">Foundational training in data communication, routing, switching, and enterprise network fundamentals.</p>
+                        <p class="cert-org">Huawei ICT Academy</p>
+                        <p class="cert-note">Core foundations in data communication, routing, switching, and network architecture.</p>
                     </article>
 
-                    <article class="cert-card reveal">
-                        <span class="cert-badge">Networking</span>
+                    <article class="cert-item spotlight-card reveal">
+                        <span class="cert-tag">Networking</span>
                         <h3>General Knowledge of Computer Networks</h3>
-                        <p class="cert-issuer">Huawei ICT Academy</p>
-                        <p class="cert-desc">Core concepts of computer networking protocols, architectures, and connectivity.</p>
+                        <p class="cert-org">Huawei ICT Academy</p>
+                        <p class="cert-note">Essential concepts of computer networking protocols and connectivity.</p>
                     </article>
 
-                    <article class="cert-card reveal">
-                        <span class="cert-badge">Community</span>
+                    <article class="cert-item spotlight-card reveal">
+                        <span class="cert-tag">Community</span>
                         <h3>Certificate of Appreciation — "Together We Can"</h3>
-                        <p class="cert-issuer">Civic Engagement &amp; Community Development</p>
-                        <p class="cert-desc">Recognized for active participation and contribution to community development initiatives under a Civic Engagement and Community Development project.</p>
+                        <p class="cert-org">Civic Engagement &amp; Community Development</p>
+                        <p class="cert-note">Recognized for active participation and contribution to community development initiatives.</p>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section class="section" id="contact">
+        <!-- Contact (Direct Gmail Link — No Compose Form) -->
+        <section class="section section-border" id="contact">
             <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-eyebrow">06 / Contact</span>
-                    <h2 class="section-title">Let's build something together</h2>
-                    <p class="section-subtitle">Available for junior full-stack development, AI/ML, and cybersecurity internships or collaborative projects.</p>
-                </div>
+                <div class="contact-panel spotlight-card reveal">
+                    <span class="eyebrow">06 // Contact</span>
+                    <h2 class="section-title">For contact, reach me on Gmail</h2>
+                    <p class="contact-lead">
+                        Available for junior full-stack development, AI/ML, and cybersecurity internships or collaborative projects. Click below to open Gmail directly — the recipient is pre-filled, and you can write your subject and message right in Gmail.
+                    </p>
 
-                <div class="contact-grid">
-                    <div class="contact-cards reveal">
-                        <div class="contact-item">
-                            <div>
-                                <span class="contact-label">Email</span>
-                                <a href="mailto:mohdshaffan63@gmail.com" class="contact-value">mohdshaffan63@gmail.com</a>
-                            </div>
-                            <button class="copy-btn" type="button" data-copy="mohdshaffan63@gmail.com" aria-label="Copy email address">Copy</button>
-                        </div>
-
-                        <div class="contact-item">
-                            <div>
-                                <span class="contact-label">Phone</span>
-                                <a href="tel:+923229182734" class="contact-value">0322-9182734</a>
-                            </div>
-                            <button class="copy-btn" type="button" data-copy="0322-9182734" aria-label="Copy phone number">Copy</button>
-                        </div>
-
-                        <div class="contact-item">
-                            <div>
-                                <span class="contact-label">GitHub</span>
-                                <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/Shr2005-dot</a>
-                            </div>
-                            <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="copy-btn">Open</a>
-                        </div>
-
-                        <div class="contact-item">
-                            <div>
-                                <span class="contact-label">Location</span>
-                                <span class="contact-value">Karachi, Pakistan</span>
-                            </div>
+                    <div class="gmail-box">
+                        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohdshaffan63@gmail.com" target="_blank" rel="noopener noreferrer" class="gmail-address">
+                            mohdshaffan63@gmail.com
+                        </a>
+                        <div class="gmail-actions">
+                            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohdshaffan63@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                                </svg>
+                                <span>Open in Gmail</span>
+                            </a>
+                            <button class="btn btn-secondary" type="button" data-copy="mohdshaffan63@gmail.com">
+                                Copy Email
+                            </button>
                         </div>
                     </div>
 
-                    <form class="contact-form reveal" id="contact-form">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="sender-name">Your Name</label>
-                                <input id="sender-name" name="name" type="text" placeholder="Jane Doe" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="sender-email">Email</label>
-                                <input id="sender-email" name="email" type="email" placeholder="jane@example.com" required>
+                    <div class="contact-meta-grid">
+                        <div class="contact-meta-item">
+                            <span class="spec-k">Phone</span>
+                            <div class="meta-val-row">
+                                <a href="tel:+923229182734">0322-9182734</a>
+                                <button class="mini-copy" type="button" data-copy="0322-9182734" aria-label="Copy phone number">Copy</button>
                             </div>
                         </div>
-                        <div class="form-group">
-                            <label for="sender-subject">Subject</label>
-                            <input id="sender-subject" name="subject" type="text" placeholder="Junior Developer Opportunity" required>
+
+                        <div class="contact-meta-item">
+                            <span class="spec-k">GitHub</span>
+                            <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer" class="meta-val-link">github.com/Shr2005-dot ↗</a>
                         </div>
-                        <div class="form-group">
-                            <label for="sender-message">Message</label>
-                            <textarea id="sender-message" name="message" rows="5" placeholder="Hi Shaffan, I'd love to talk about..." required></textarea>
+
+                        <div class="contact-meta-item">
+                            <span class="spec-k">Location</span>
+                            <span class="meta-val-text">Karachi, Pakistan</span>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-block">
-                            <span>Compose Email</span>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/>
-                            </svg>
-                        </button>
-                        <p class="form-note" id="form-note">Opens your default email client addressed to mohdshaffan63@gmail.com.</p>
-                    </form>
+                    </div>
                 </div>
             </div>
         </section>
@@ -680,15 +598,12 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-inner">
-            <div class="footer-brand">
-                <span class="logo-mark logo-mark-sm">SR</span>
-                <span>© <span id="current-year"></span> Shaffan Rizwan</span>
-            </div>
+            <span class="footer-brand">&lt;SR/&gt; © <span id="current-year"></span> Shaffan Rizwan</span>
             <div class="footer-links">
                 <a href="https://github.com/Shr2005-dot" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://deskmind-theta.vercel.app/" target="_blank" rel="noopener noreferrer">DeskMind</a>
-                <a href="mailto:mohdshaffan63@gmail.com">Email</a>
-                <a href="#home">Back to top ↑</a>
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohdshaffan63@gmail.com" target="_blank" rel="noopener noreferrer">Gmail</a>
+                <a href="#home">Top ↑</a>
             </div>
         </div>
     </footer>

@@ -12,7 +12,7 @@ Static personal portfolio site built with plain HTML, CSS, and JavaScript — no
 
 - `index.html` — Page structure and CV content
 - `css/style.css` — Responsive dark/light design system
-- `js/script.js` — Theme toggle, mobile drawer, project filters, copy-to-clipboard, mailto contact form, scroll reveal
+- `js/script.js` — Theme toggle, scroll progress, interactive console tabs, spotlight hover glow, mobile drawer, project filters, copy-to-clipboard, scroll reveal
 
 ## Deploy on GitHub Pages
 
